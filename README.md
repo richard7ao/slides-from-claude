@@ -24,7 +24,7 @@ You get a PowerPoint file.
 
 ## In Claude Code, you get all 19
 
-Claude Code needs a paid Claude plan. The skills are free.
+The skills are free. For Claude Code you can use a paid Claude subscription or pay for API usage.
 
 1. Open it in an empty folder, paste this, and say yes when it asks:
 
